@@ -8,7 +8,7 @@ import Sheet from "./Sheet.astro";
 import fs from "node:fs";
 import type { HomeText } from "../i18n/en";
 import { getPosts, niceDate } from "../lib/posts";
-import { SITE, APP_STORE, AUTHOR, RELEASE, released } from "../lib/site";
+import { SITE, APP_STORE, AUTHOR, RELEASE, released, EVENT_URL, eventOn } from "../lib/site";
 
 interface Props { t: HomeText }
 const { t } = Astro.props;
@@ -161,6 +161,24 @@ const alternates: [string, string][] = [["en", "/"], ["de", "/de/"], ["x-default
       {t.facts.map((f) => <li><b data-count={f.count}>{f.b}</b>{f.t}</li>)}
     </ul>
   </div>
+
+  <!-- The App Store's in-app event, while it runs (src/lib/site.ts EVENT). -->
+  {eventOn() && (
+    <section class="event" id="chapter-2" aria-labelledby="h-event">
+      <div class="wrap">
+        <a class="event-card reveal" href={EVENT_URL}>
+          <Picture base="/assets/img/event-chapter2" widths={[1000, 1600]} width={1600} height={900} alt={t.event.alt}
+            sizes="(max-width: 76rem) 100vw, 76rem" />
+          <div class="event-text">
+            <span class="kicker">{t.event.kicker}</span>
+            <h2 id="h-event">{t.event.h2}</h2>
+            <p>{t.event.p}</p>
+            <span class="btn">{t.event.cta} →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  )}
 
   <!-- Day and night, both always in view. -->
   <section class="topic" id="the-game" aria-labelledby="h-dn">

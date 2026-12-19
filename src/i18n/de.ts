@@ -35,6 +35,13 @@ export const de: HomeText = {
     ticks: ["Frühling · der erste Tag", "Frühling", "Sommer", "Herbst", "Winter", "Winter · die Dämmerung", "Winter · die Nacht"],
     hint: "Scroll durch das Jahr",
   },
+  event: {
+    kicker: "In-App-Event · bis 16. Jänner",
+    h2: "Kapitel 2: Vier neue Länder",
+    p: "Vier Länder, die Fäule als vierte Einstimmung und fünf neue Zauber. Touch oder Maus und Tastatur, ein Kauf für alle deine Geräte.",
+    cta: "Zum Event",
+    alt: "Ein verschneites Dorf bei Nacht, die Mauern hell, aus dem Wald drängt der violette Schwarm der Fäule heran",
+  },
   facts: [
     { b: "12 Nächte", t: "ein Durchgang, etwa 40 Min." },
     { b: "2.500", count: 2500, t: "Fäule auf einmal" },

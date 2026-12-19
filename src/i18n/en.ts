@@ -34,6 +34,13 @@ export const en = {
     ticks: ["Spring · the first day", "Spring", "Summer", "Autumn", "Winter", "Winter · nightfall", "Winter · the night"],
     hint: "Scroll to live the year",
   },
+  event: {
+    kicker: "In-app event · until 16 January",
+    h2: "Chapter 2: Four New Lands",
+    p: "Four lands, the Blight as your fourth Attunement and five new spells. Touch or mouse and keyboard, one purchase for all your devices.",
+    cta: "See the event",
+    alt: "A snowed-in village at night, its walls lit, the Blight's violet swarm pressing in from the forest",
+  },
   facts: [
     { b: "12 nights", t: "one run, about 40 min" },
     { b: "2,500", count: 2500, t: "Blight at once" },

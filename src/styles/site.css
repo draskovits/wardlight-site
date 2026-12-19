@@ -86,6 +86,27 @@ figcaption { font: italic .9rem/1.45 var(--serif); color: var(--dim); margin-top
 }
 .btn:hover { background: var(--lantern-hot); color: #1a1206; }
 
+/* ---------------------------------------------------------------- the in-app event, while it runs */
+.event { padding: clamp(2.5rem, 6vw, 4.5rem) 0 0; }
+.event-card { position: relative; display: block; border-radius: 22px; overflow: hidden; color: var(--ink); text-decoration: none;
+  background: #000; box-shadow: 0 50px 120px -40px rgba(0,0,0,.95); aspect-ratio: 16 / 9; }
+.event-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
+.event-card:hover img { transform: scale(1.02); }
+.event-card::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(90deg, rgba(8,6,14,.88) 0%, rgba(8,6,14,.6) 38%, rgba(8,6,14,0) 66%); }
+.event-text { position: absolute; z-index: 1; left: 0; top: 0; bottom: 0; width: min(30rem, 52%); padding: clamp(1.4rem, 4vw, 3rem);
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.event .kicker { font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--lantern); font-weight: 600; }
+.event h2 { font-size: clamp(1.8rem, 4vw, 3.2rem); margin: .5rem 0 0; }
+.event p { color: var(--ink-2); font-size: clamp(1rem, 1.5vw, 1.15rem); margin: .9rem 0 1.4rem; }
+.event-card:hover .btn { background: var(--lantern-hot); }
+@media (max-width: 760px) {
+  .event-card { aspect-ratio: auto; display: flex; flex-direction: column; }
+  .event-card picture { aspect-ratio: 16 / 9; }
+  .event-card::after { display: none; }
+  .event-text { position: static; width: auto; padding: 1.3rem 1.3rem 1.5rem; background: #0b0912; }
+}
+
 /* ---------------------------------------------------------------- the film: one village's year, played by the scroll */
 .film { position: relative; height: 340svh; background: #000; --p: 0; --e: 0; }
 .film .pin { position: sticky; top: 0; height: 100svh; overflow: hidden; transform-origin: 50% 100%;
